@@ -1,0 +1,12 @@
+[
+  {
+    "state": "California",
+    "plate_title": "Sample plate (repo uses real filenames under plates/CA/)",
+    "plate_img": "APPORTIONED.gif"
+  },
+  {
+    "state": "TX",
+    "plate_title": "Another sample — use state + plate_img from us-license-plates.csv",
+    "plate_img": "auto.AKA.png"
+  }
+]
